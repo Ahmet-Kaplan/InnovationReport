@@ -1,0 +1,241 @@
+{
+  "title": "TUBITAK 2209 Project Evaluation Rubric",
+  "description": "Scoring rubric for Innovation and Entrepreneurship course projects submitted in TUBITAK 2209 undergraduate research project format and based on the Business Model Canvas assignment.",
+  "scale": "Each criterion is scored from 0 to its max_score. The sum of all max_scores is 100.",
+  "total_points": 100,
+  "grade_bands": [
+    { "min": 90, "grade": "AA", "label": "Excellent" },
+    { "min": 85, "grade": "BA", "label": "Very Good" },
+    { "min": 80, "grade": "BB", "label": "Good" },
+    { "min": 75, "grade": "CB", "label": "Satisfactory" },
+    { "min": 70, "grade": "CC", "label": "Pass" },
+    { "min": 65, "grade": "DC", "label": "Weak Pass" },
+    { "min": 60, "grade": "DD", "label": "Marginal Pass" },
+    { "min": 50, "grade": "FD", "label": "Fail (conditional)" },
+    { "min": 0, "grade": "FF", "label": "Fail" }
+  ],
+  "components": [
+    {
+      "id": "A",
+      "name": "2209 Compliance",
+      "max_score": 40,
+      "description": "How completely and substantively the report follows the official TUBITAK 2209-A 2026 proposal structure (all required sections, a valid SUMMARY/OZET, and the numeric rules). Scored by the AI from the official format specification and the programmatic section check.",
+      "anchors": {
+        "excellent": "All required official sections are present and meaningfully filled; SUMMARY/OZET is within the allowed word range; numeric rules are respected.",
+        "good": "Most official sections are present and filled; only minor structural or word-count gaps.",
+        "fair": "Several required sections are missing, empty, or superficial; SUMMARY is out of range.",
+        "poor": "The document largely ignores the 2209-A format; most sections are absent."
+      }
+    },
+    {
+      "id": "B",
+      "name": "Report Content",
+      "max_score": 30,
+      "description": "The substantive quality of the proposal. The 15 criteria C01-C15 are each scored from 0 to their max_score (sum 100) and the total is scaled to 30 points."
+    },
+    {
+      "id": "C",
+      "name": "Web Page Content",
+      "max_score": 20,
+      "description": "The quality and substance of the live project web application, judged from the verified website evidence (reachability, page title, detected features, and visible page text). An offline or missing site scores 0.",
+      "anchors": {
+        "excellent": "Site is live with a descriptive title and a rich set of relevant, working features clearly matching the project.",
+        "good": "Site is live with a title and several relevant features; some content is thin or generic.",
+        "fair": "Site is live but sparse, with few detectable features or little meaningful content.",
+        "poor": "Site is offline, has no URL, or shows no relevant application content."
+      }
+    },
+    {
+      "id": "D",
+      "name": "Purchased Domain",
+      "max_score": 10,
+      "description": "Awarded only when the submitted project URL uses a purchased custom domain. Free hosting subdomains (render.com, onrender.com, vercel.com, vercel.app, netlify.app, github.io, pages.dev, workers.dev, lovable.app, etc.) score 0. Binary: 10 or 0.",
+      "anchors": {
+        "excellent": "A purchased custom domain is submitted (e.g. example.com, example.com.tr).",
+        "poor": "Only a free hosting subdomain is submitted (e.g. app.onrender.com, app.vercel.app, user.github.io)."
+      }
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C01",
+      "name": "Main Idea and Concept",
+      "max_score": 8,
+      "description": "How clearly the core project idea is explained: what the application does, how it works, and what makes it distinctive or novel.",
+      "anchors": {
+        "excellent": "Concept is original, concrete, and immediately understandable; the value and novelty are explicit.",
+        "good": "Concept is clear and mostly specific; some novelty or detail is present.",
+        "fair": "Concept is identifiable but generic, vague, or only partially described.",
+        "poor": "No coherent main idea, or the description is copied/irrelevant."
+      }
+    },
+    {
+      "id": "C02",
+      "name": "Purpose, Importance and Problem Statement",
+      "max_score": 8,
+      "description": "The problem being solved is defined and its importance/motivation is justified for the target context.",
+      "anchors": {
+        "excellent": "A specific real problem is defined with evidence or clear reasoning about why it matters.",
+        "good": "Problem and importance are stated clearly but with limited supporting detail.",
+        "fair": "Problem is mentioned generally; importance is asserted rather than justified.",
+        "poor": "No clear problem or purpose, or importance is not addressed."
+      }
+    },
+    {
+      "id": "C03",
+      "name": "Goals and Objectives",
+      "max_score": 6,
+      "description": "Project aims are specific, measurable where appropriate, realistic, and consistent with the rest of the proposal.",
+      "anchors": {
+        "excellent": "Goals are specific, measurable, achievable, and directly linked to activities and outputs.",
+        "good": "Goals are clear and realistic but only partly measurable.",
+        "fair": "Goals are broad or abstract ('raise awareness', 'improve things') with little specificity.",
+        "poor": "No identifiable goals, or goals contradict the project description."
+      }
+    },
+    {
+      "id": "C04",
+      "name": "Target Audience / Market and Business Model Canvas Alignment",
+      "max_score": 8,
+      "description": "Target users/market are identified and the project shows clear links to the Business Model Canvas assignment (customer segments, value propositions, channels, customer relationships, revenue, key resources/activities/partners, cost structure).",
+      "anchors": {
+        "excellent": "Target market is well defined and several BMC elements are explicitly and coherently applied.",
+        "good": "Target audience is clear and 2-3 BMC elements are meaningfully connected.",
+        "fair": "Audience is mentioned vaguely; BMC connection is superficial or listed without explanation.",
+        "poor": "No target audience or no visible connection to the Business Model Canvas."
+      }
+    },
+    {
+      "id": "C05",
+      "name": "User Benefit and Value Proposition",
+      "max_score": 6,
+      "description": "How the application benefits its users and how it differs from existing alternatives.",
+      "anchors": {
+        "excellent": "Concrete user benefits and a clear differentiated value proposition are described.",
+        "good": "Benefits are clear; differentiation is implied or briefly stated.",
+        "fair": "Generic benefits ('easy', 'useful') with no clear differentiation.",
+        "poor": "User benefit is not explained."
+      }
+    },
+    {
+      "id": "C06",
+      "name": "Methodology and Project Phases / Work Plan",
+      "max_score": 10,
+      "description": "The project phases from planning to completion are described, with a logical sequence, work packages, and a timeline or milestones.",
+      "anchors": {
+        "excellent": "A complete, well-sequenced work plan with phases, milestones, and a clear timeline is provided.",
+        "good": "Main phases are described in a sensible order; timeline is implied or roughly given.",
+        "fair": "Phases are listed but loosely connected, with no timeline or milestones.",
+        "poor": "No methodology or phase description."
+      }
+    },
+    {
+      "id": "C07",
+      "name": "Data Collection and Approach Justification",
+      "max_score": 7,
+      "description": "How information/data will be collected is described and the chosen methods are justified as appropriate for the goals.",
+      "anchors": {
+        "excellent": "Specific data sources and collection methods are given and explicitly justified against the objectives.",
+        "good": "Data collection methods are named and reasonably appropriate; justification is brief.",
+        "fair": "Data collection is mentioned ('research', 'survey') without detail or justification.",
+        "poor": "No description of how data will be obtained."
+      }
+    },
+    {
+      "id": "C08",
+      "name": "Tools, Software and AI / Collaboration Resources",
+      "max_score": 5,
+      "description": "The tools, software, AI tools, research tools, and collaboration software to be used are named and appropriate.",
+      "anchors": {
+        "excellent": "A specific, well-matched toolset is listed (development, research, AI, collaboration) with reasons for each.",
+        "good": "Several relevant tools are named, at least one AI tool is mentioned.",
+        "fair": "Tools are mentioned generically or only one or two are named.",
+        "poor": "No tools or resources mentioned."
+      }
+    },
+    {
+      "id": "C09",
+      "name": "Web Application and Deployment Plan (Domain and Hosting)",
+      "max_score": 10,
+      "description": "A concrete plan for the required web application, including a suitable domain name strategy and a hosting provider selection, is presented and is technically realistic.",
+      "anchors": {
+        "excellent": "Clear app scope, domain name plan, named hosting provider, and realistic deployment steps and costs are given.",
+        "good": "Web app, domain, and hosting are all addressed with sensible choices; some deployment detail is missing.",
+        "fair": "The web app is mentioned but domain and/or hosting are vague or unrealistic.",
+        "poor": "No web application plan, or no mention of domain and hosting."
+      }
+    },
+    {
+      "id": "C10",
+      "name": "Financial Breakdown and Budget",
+      "max_score": 6,
+      "description": "Costs are itemised (materials, software, domain name, hosting, other resources) and are realistic and complete.",
+      "anchors": {
+        "excellent": "A detailed, realistic, itemised budget with quantities/prices covers all required categories.",
+        "good": "Most cost categories are listed with reasonable amounts.",
+        "fair": "A short or incomplete cost list; amounts are vague or unrealistic.",
+        "poor": "No financial breakdown."
+      }
+    },
+    {
+      "id": "C11",
+      "name": "Expected Output and Main Features",
+      "max_score": 6,
+      "description": "The expected deliverable (a working web application hosted online on the chosen domain) and its main features are described and linked to the goals.",
+      "anchors": {
+        "excellent": "A concrete hosted web application with a clear feature list is described and tied to project goals.",
+        "good": "The web app and key features are described; the link to goals is present but light.",
+        "fair": "Output is described generically ('an app') with few concrete features.",
+        "poor": "Expected output is unclear or does not match the assignment requirement."
+      }
+    },
+    {
+      "id": "C12",
+      "name": "Success Measurement and Evaluation Plan",
+      "max_score": 4,
+      "description": "Plans for measuring success using feedback, survey responses, or performance measures are specified.",
+      "anchors": {
+        "excellent": "Concrete metrics, feedback/survey instruments, and target thresholds are defined.",
+        "good": "At least one clear feedback or performance measure is described.",
+        "fair": "Success measurement is mentioned generically ('get feedback') with no method.",
+        "poor": "No plan for measuring success."
+      }
+    },
+    {
+      "id": "C13",
+      "name": "Scientific / Technical Quality and Innovation (TUBITAK 2209 Fit)",
+      "max_score": 8,
+      "description": "The proposal has a research or technical question, shows innovation, is technically sound, and is appropriate in scope for a TUBITAK 2209 undergraduate project.",
+      "anchors": {
+        "excellent": "Clear research/technical question, genuine novelty, sound approach, and a feasible, well-scoped contribution.",
+        "good": "Technically sound and somewhat innovative; scope is appropriate.",
+        "fair": "Mostly a generic software build with little research framing or novelty.",
+        "poor": "No research/technical framing or technically incoherent."
+      }
+    },
+    {
+      "id": "C14",
+      "name": "Structure, Completeness and TUBITAK 2209 Format Compliance",
+      "max_score": 5,
+      "description": "All required sections are present, the document follows the requested TUBITAK 2209 structure, and it is organised and easy to read.",
+      "anchors": {
+        "excellent": "All required sections are present, clearly headed, well organised, and easy to follow.",
+        "good": "Most required sections are present and readable; minor structural gaps.",
+        "fair": "Several required sections are missing or hard to locate.",
+        "poor": "Document is unstructured or largely incomplete."
+      }
+    },
+    {
+      "id": "C15",
+      "name": "Language, Spelling and Grammar",
+      "max_score": 3,
+      "description": "The document is polished, professional, and free of spelling and grammar errors.",
+      "anchors": {
+        "excellent": "Clear, professional language with essentially no errors.",
+        "good": "Readable with only minor language mistakes.",
+        "fair": "Frequent errors that distract the reader.",
+        "poor": "Language errors severely impede understanding."
+      }
+    }
+  ]
+}

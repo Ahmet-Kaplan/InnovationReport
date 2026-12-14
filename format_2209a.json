@@ -1,0 +1,136 @@
+{
+  "program": "TUBITAK 2209-A University Students Research Projects Support Program",
+  "call_year": 2026,
+  "source_pdf": "TUBITAK_2209-A_2026_Basvuru_Icerigi_Bilgi_Notu.pdf",
+  "source_url": "https://tubitak.gov.tr/sites/default/files/2026-10/2209-A_Basvuru_Icerigi_Bilgi_Notu.pdf",
+  "note": "Structures and limits below are transcribed from the official 2026 'Arastirma Onerisi Iceriginde Dikkat Edilecek Hususlar' information note. Students submitted English translations of these headings.",
+  "abstract": {
+    "aliases": ["OZET", "SUMMARY", "ABSTRACT"],
+    "match": "word",
+    "min_words": 25,
+    "max_words": 450,
+    "must_cover": [
+      "scientific quality",
+      "method",
+      "project management",
+      "widespread impact"
+    ]
+  },
+  "sections": [
+    {
+      "id": "S11",
+      "official": "1.1 Konunun Onemi ve Arastirma Onerisinin Bilimsel Niteligi",
+      "english": "Importance of the subject, original value and research question",
+      "aliases": ["1.1 Importance", "1.1 Konunun Onemi"],
+      "min_chars": 350,
+      "requirements": [
+        "scope, boundaries and importance of the topic",
+        "which literature gap or problem is addressed, with citations",
+        "research question and any hypotheses",
+        "relation to the 12th Development Plan / 2030 ST strategy where relevant"
+      ]
+    },
+    {
+      "id": "S12",
+      "official": "1.2 Amac ve Hedefler",
+      "english": "Aims and goals",
+      "aliases": ["1.2 Aims", "1.2 Amac", "1.2 Goals"],
+      "min_chars": 350,
+      "requirements": ["clear, measurable, realistic and achievable aims and goals"]
+    },
+    {
+      "id": "S2",
+      "official": "2. Yontem",
+      "english": "Method",
+      "aliases": ["2. METHOD", "2. YONTEM", "2.1 Research design", "2.1 Arastirma tasarimi"],
+      "min_chars": 350,
+      "requirements": [
+        "research design and techniques suited to the aims, with literature references",
+        "dependent and independent variables",
+        "statistical methods",
+        "preliminary work or feasibility study if any",
+        "link between methods and the work timeline"
+      ]
+    },
+    {
+      "id": "S31",
+      "official": "3.1 Calisma Takvimi",
+      "english": "Work timeline",
+      "aliases": ["3.1 Work", "3.1 Calisma", "3.1 Timeline"],
+      "min_chars": 0,
+      "requirements": [
+        "main activities, durations, success criteria and contribution to success",
+        "total project duration at most 12 months",
+        "at least one work package",
+        "literature review, report writing, dissemination and procurement not shown as separate work packages",
+        "success criterion values sum to 100"
+      ]
+    },
+    {
+      "id": "S32",
+      "official": "3.2 Risk Yonetimi",
+      "english": "Risk management",
+      "aliases": ["3.2 Risk", "3.3 Risk", "3.2 Risk Yonetimi"],
+      "min_chars": 0,
+      "requirements": ["risks plus Plan B measures that do not divert from the main goals"]
+    },
+    {
+      "id": "S33",
+      "official": "3.3 Arastirma Olanaklari",
+      "english": "Research infrastructures / facilities",
+      "aliases": ["3.3 Research", "3.3 Arastirma", "3.4 Research"],
+      "min_chars": 0,
+      "requirements": ["existing infrastructure and equipment in the institutions where the project runs"]
+    },
+    {
+      "id": "S4",
+      "official": "4. Arastirma Onerisinin Yaygin Etkisi",
+      "english": "Widespread impact",
+      "aliases": ["4. IMPACT", "4. YAYGIN", "4.1 Expected output", "4.1 Beklenen"],
+      "min_chars": 0,
+      "requirements": ["expected outputs grouped by category, based on measurable and realistic targets"]
+    },
+    {
+      "id": "S5",
+      "official": "5. Belirtmek Istediginiz Diger Konular",
+      "english": "Other subjects you would like to mention",
+      "aliases": ["5. OTHER SUBJECTS", "5. BELIRTMEK", "5.1 Budget", "5.1 Butce"],
+      "min_chars": 0,
+      "requirements": ["only information that contributes to evaluating the proposal"]
+    },
+    {
+      "id": "S6",
+      "official": "6. Ekler",
+      "english": "Appendices",
+      "aliases": ["6. APPENDIX", "6. EKLER", "APPENDIX-1", "APPENDIX 1"],
+      "optional": true,
+      "min_chars": 0,
+      "requirements": ["scales, surveys and other supporting material"]
+    },
+    {
+      "id": "SREF",
+      "official": "Kaynaklar",
+      "english": "References",
+      "aliases": ["KAYNAKLAR", "REFERENCES"],
+      "match": "word",
+      "min_chars": 0,
+      "requirements": [
+        "formatted per TUBITAK bibliographic rules",
+        "every listed source cited in the proposal text",
+        "DOI appended for sources that have one"
+      ]
+    }
+  ],
+  "numeric_rules": {
+    "max_project_months": 12,
+    "min_work_packages": 1,
+    "success_criteria_total": 100,
+    "abstract_min_words": 25,
+    "abstract_max_words": 450,
+    "section_min_chars": {
+      "1.1": 350,
+      "1.2": 350,
+      "2": 350
+    }
+  }
+}

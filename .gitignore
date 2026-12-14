@@ -1,0 +1,9 @@
+config.json
+results/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+submissions_pdf*/
+*.xlsx
