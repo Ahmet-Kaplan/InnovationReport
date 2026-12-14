@@ -7,3 +7,4 @@ venv/
 
 submissions_pdf*/
 *.xlsx
+!sample_answers.xlsx
