@@ -599,7 +599,7 @@ def build_pdf_tasks(
         submission_text = metadata + "\n\n### PROJECT DOCUMENT TEXT\n" + pdf_content + "\n".join(extra)
         tasks.append({
             "id": group["id"], "text": submission_text, "source": source,
-            "skipped": skipped, "urls": urls,
+            "skipped": skipped, "urls": urls, "members": members,
         })
     return tasks
 
@@ -1026,7 +1026,7 @@ def safe_name(value: str) -> str:
 def write_summary_csv(path: Path, records: List[Dict[str, Any]], rubric: Dict[str, Any]) -> None:
     comp_defs = rubric.get("_components", {})
     comp_ids = ("A", "B", "C", "D")
-    header = ["Submission", "Source Document", "Duplicates Ignored"]
+    header = ["Submission", "Group Members", "Source Document", "Duplicates Ignored"]
     header += [f"{cid} {comp_defs.get(cid, {}).get('name', cid)} (0-{comp_defs.get(cid, {}).get('max_score', 0):g})" for cid in comp_ids]
     header += ["Content raw (0-100)"]
     header += [f"{c['id']} {c.get('name', '')} (/{c['max_score']})" for c in rubric["criteria"]]
@@ -1039,7 +1039,7 @@ def write_summary_csv(path: Path, records: List[Dict[str, Any]], rubric: Dict[st
             result = record["result"]
             scores = {item["id"]: item["score"] for item in result["criteria"]}
             components = result.get("components", {})
-            row = [record["id"], record.get("source", ""), " | ".join(record.get("skipped", []))]
+            row = [record["id"], " | ".join(record.get("members", [])), record.get("source", ""), " | ".join(record.get("skipped", []))]
             row += [components.get(cid, {}).get("score", 0) for cid in comp_ids]
             row += [result.get("content_raw", 0)]
             row += [scores.get(str(c["id"]).upper(), 0) for c in rubric["criteria"]]
@@ -1273,6 +1273,7 @@ def main(argv: Optional[List[str]] = None) -> None:
             "id": group_id, "result": result, "source": task["source"],
             "skipped": task.get("skipped", []), "report": str(report_path),
             "format_compliance": compliance, "web_evidence": web_evidence,
+            "members": task.get("members", []),
         }
         write_report(report_path, record)
         records.append(record)
